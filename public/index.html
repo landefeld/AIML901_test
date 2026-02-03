@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Jobs Board - Top 50 AI Companies from a16z Report</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">🚀</span>
+          <h1>AI Jobs Board</h1>
+        </div>
+        <p class="tagline">Job listings from the Top 50 AI companies (a16z Spending Report)</p>
+      </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-value" id="total-jobs">-</span>
+        <span class="stat-label">Total Jobs</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="total-companies">50</span>
+        <span class="stat-label">Companies</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="last-updated">-</span>
+        <span class="stat-label">Last Updated</span>
+      </div>
+    </div>
+
+    <!-- Email Subscription Banner -->
+    <div class="subscribe-banner">
+      <div class="subscribe-content">
+        <div class="subscribe-text">
+          <h3>Get Weekly Job Alerts</h3>
+          <p>Receive new AI job listings directly in your inbox every Monday</p>
+        </div>
+        <form class="subscribe-form" id="subscribe-form">
+          <input type="email" id="email-input" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+      <div class="subscribe-message" id="subscribe-message"></div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search jobs, companies, or keywords...">
+        <span class="search-icon">🔍</span>
+      </div>
+      <div class="filter-group">
+        <select id="company-filter">
+          <option value="">All Companies</option>
+        </select>
+        <select id="category-filter">
+          <option value="">All Categories</option>
+          <option value="LLM/AI Assistant">LLM/AI Assistant</option>
+          <option value="Coding">Coding</option>
+          <option value="Creative/Design">Creative/Design</option>
+          <option value="Creative/Video">Creative/Video</option>
+          <option value="Creative Audio">Creative Audio</option>
+          <option value="Sales/GTM">Sales/GTM</option>
+          <option value="Customer Service">Customer Service</option>
+          <option value="Recruiting/HR">Recruiting/HR</option>
+          <option value="Workspace">Workspace</option>
+          <option value="Content/Marketing">Content/Marketing</option>
+          <option value="Image Generation">Image Generation</option>
+          <option value="ML Platform">ML Platform</option>
+          <option value="Legal">Legal</option>
+          <option value="Finance">Finance</option>
+        </select>
+        <select id="sort-filter">
+          <option value="date-desc">Newest First</option>
+          <option value="date-asc">Oldest First</option>
+          <option value="company-rank">Company Rank</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Job Listings -->
+    <main class="jobs-container">
+      <div class="jobs-header">
+        <h2>Latest Job Listings</h2>
+        <span class="job-count" id="job-count">Loading...</span>
+      </div>
+
+      <div class="jobs-list" id="jobs-list">
+        <div class="loading">
+          <div class="spinner"></div>
+          <p>Loading jobs from 50 AI companies...</p>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination" id="pagination">
+        <button class="btn btn-secondary" id="prev-btn" disabled>← Previous</button>
+        <span class="page-info" id="page-info">Page 1</span>
+        <button class="btn btn-secondary" id="next-btn">Next →</button>
+      </div>
+    </main>
+
+    <!-- Companies Section -->
+    <section class="companies-section">
+      <h2>Featured Companies (a16z Top 50)</h2>
+      <div class="companies-grid" id="companies-grid">
+        <!-- Companies will be populated here -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Data sourced from <a href="https://a16z.com/the-ai-application-spending-report-where-startup-dollars-really-go/" target="_blank">a16z AI Application Spending Report</a></p>
+      <p>Jobs are fetched directly from company career pages. Updated every 6 hours.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
