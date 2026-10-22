@@ -1,0 +1,14 @@
+{
+  "name": "wisco-wagon-bot",
+  "version": "1.0.0",
+  "description": "Watches a Slack channel for someone selling a Wisco Wagon spot and offers to buy it.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.22.0",
+    "@anthropic-ai/sdk": "^0.40.1"
+  },
+  "license": "MIT"
+}
